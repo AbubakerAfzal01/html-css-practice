@@ -84,15 +84,6 @@ span {
   background: pink;
 }
 
-.back-to-top {
-    position: fixed;
-    background-color: 
-    padding: 10px 14px;
-    border-radius: 50%; 
-    color: rgb(20, 29, 86);
-    bottom: 20px; 
-    right: 20px;
-}
 
 .sticky {
   position: sticky;
