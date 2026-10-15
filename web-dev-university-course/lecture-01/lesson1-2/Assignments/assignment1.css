@@ -71,11 +71,6 @@ pre {
     justify-content: center;
     margin: 15px 0;
 }
-
-
-
-
-
 .port-light1 {
     color: #00ff00; 
     background-color: #000000;
@@ -182,8 +177,6 @@ main {
     margin: 30px auto;
     padding: 0 20px;
 }
-
-
 section {
     background-color: #ffffff;
     padding: 25px;
@@ -193,6 +186,7 @@ section {
     border: 1px solid #eaeaea;
     transition: transform 0.2s ease, background-color 0.2s ease;
 }
+
 
 
 .intro-text {
