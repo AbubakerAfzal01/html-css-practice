@@ -19,7 +19,7 @@ nav li a{
     margin: 1px;
     border: 1px solid black;
 }
-/* short-hand padding : clockwise: top, right, bottom, left*/
+
 #welcome {
     padding: 10px 15px 10px 15px;
 }
@@ -35,12 +35,12 @@ nav li a{
     list-style-type: square;
     width: auto; 
 }
- /* relative units: rem */
+
 
 p {
     font-size: 1.2rem;
 }
-/* viewport height */
+
 address {
     width: 100vw;  } 
 
