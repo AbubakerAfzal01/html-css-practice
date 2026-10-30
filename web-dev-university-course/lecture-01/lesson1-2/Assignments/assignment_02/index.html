@@ -1,0 +1,265 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment-02 HTML Tables</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+
+        <header class="banner">
+            <img src="iub.png" alt="The Islamia University of Bahawalpur - Department of Computer Science">
+        </header>
+
+        <nav class="navbar">
+            <a href="#table-01">Table 1</a>
+            <a href="#table-02">Table 2</a>
+            <a href="#table-03">Table 3</a>
+            <a href="#table-04">Table 4</a>
+            <a href="#table-05">Table 5</a>
+        </nav>
+
+        <div class="assignment-info">
+            <h1>Assignment 2</h1>
+            <p class="tagline">HTML ----------- CSS</p>
+            <table>
+                <tbody>
+                    <tr>
+                        <th scope="row">Full Name:</th>
+                        <td>Abubaker Afzal</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Subject:</th>
+                        <td>Web Development</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Submitted To:</th>
+                        <td>Ma'am Beenish Manzoor</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Date:</th>
+                        <td>29/10/2026</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Submission:</th>
+                        <td>Assignment 2</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <section class="table-01" id="table-01">
+            <h3>HTML Tables</h3>
+            <table class="table-classic">
+                <tr>
+                    <th>Sr. No.</th>
+                    <th>Name</th>
+                    <th>Age</th>
+                    <th>City</th>
+                </tr>
+                <tr>
+                    <td>1</td>
+                    <td>John Doe</td>
+                    <td>25</td>
+                    <td>New York</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>Jane Smith</td>
+                    <td>30</td>
+                    <td>Los Angeles</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>Mike Johnson</td>
+                    <td>28</td>
+                    <td>Chicago</td>
+                </tr>
+            </table>
+        </section>
+
+        <section class="table-02" id="table-02">
+            <h3>HTML Table with caption</h3>
+            <table class="table-dark-theme">
+                <caption>Employee Information</caption>
+                <thead>
+                    <tr>
+                        <th>Sr. No.</th>
+                        <th>Name</th>
+                        <th>Age</th>
+                        <th>City</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>John Doe</td>
+                        <td>25</td>
+                        <td>New York</td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>Jane Smith</td>
+                        <td>30</td>
+                        <td>Los Angeles</td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td>Mike Johnson</td>
+                        <td>28</td>
+                        <td>Chicago</td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <td colspan="4">Total Employees: 3</td>
+                    </tr>
+                </tfoot>
+            </table>
+        </section>
+
+        <section class="table-03" id="table-03">
+            <h3>Table with Border and Row Spanning</h3>
+            <table class="table-rounded">
+                <thead>
+                    <tr>
+                        <th>Category</th>
+                        <th>Item</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td rowspan="2">Fruits</td>
+                        <td>Apple</td>
+                    </tr>
+                    <tr>
+                        <td>Banana</td>
+                    </tr>
+                    <tr>
+                        <td>Vegetables</td>
+                        <td>Carrot</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section class="table-04" id="table-04">
+            <h3>Table with Scope Attribute and Column Spanning</h3>
+            <table class="table-purple">
+                <thead>
+                    <tr>
+                        <th scope="col">ID</th>
+                        <th scope="col">Name</th>
+                        <th scope="col">Age</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>John Doe</td>
+                        <td>25</td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>Jane Smith</td>
+                        <td>30</td>
+                    </tr>
+                    <tr>
+                        <td colspan="3">Total Employees: 2</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section class="table-05" id="table-05">
+            <h3>Table with Border and all other tags</h3>
+            <table class="table-exam">
+                <caption>Semester 1 Final Exam Report (2026)</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Student Name</th>
+                        <th scope="col">Subject</th>
+                        <th scope="col">Marks Obtained</th>
+                        <th scope="col">Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td rowspan="2">Ali Khan</td>
+                        <td>Web Development</td>
+                        <td>85</td>
+                        <td>Pass</td>
+                    </tr>
+                    <tr>
+                        <td>Database Systems</td>
+                        <td>90</td>
+                        <td>Pass</td>
+                    </tr>
+                    <tr>
+                        <td>Zainab Ahmed</td>
+                        <td>Data Structures</td>
+                        <td>78</td>
+                        <td>Pass</td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <td colspan="2"><strong>Total Average Marks</strong></td>
+                        <td colspan="2"><strong>84.3 / 100</strong></td>
+                    </tr>
+                </tfoot>
+            </table>
+        </section>
+
+        <div class="notes">
+            <h2>About This Page</h2>
+            <ul>
+                <li>
+                    <strong>External CSS:</strong> All styling is written in a separate file,
+                    <code>style.css</code>, and linked in the head with
+                    <code>&lt;link rel="stylesheet" href="style.css"&gt;</code>.
+                </li>
+                <li>
+                    <strong>Bookmarks:</strong> Each table section has a unique <code>id</code>
+                    (<code>table-01</code> to <code>table-05</code>). The navigation links use
+                    <code>href="#table-01"</code> and so on, so clicking a link jumps to that table.
+                </li>
+                <li>
+                    <strong>Background image:</strong> The page background is an image loaded through an
+                    absolute link (full URL) using the CSS <code>background</code> property:
+                    <code>url("https://picsum.photos/id/1015/1920/1080")</code>.
+                </li>
+                <li>
+                    <strong>Table tags used:</strong>
+                    <ul>
+                        <li>Table 1: <code>&lt;table&gt;</code>, <code>&lt;tr&gt;</code>, <code>&lt;th&gt;</code>, <code>&lt;td&gt;</code></li>
+                        <li>Table 2: <code>&lt;caption&gt;</code>, <code>&lt;thead&gt;</code>, <code>&lt;tbody&gt;</code>, <code>&lt;tfoot&gt;</code>, <code>colspan</code></li>
+                        <li>Table 3: <code>rowspan</code></li>
+                        <li>Table 4: <code>scope="col"</code>, <code>colspan</code></li>
+                        <li>Table 5: all of the above plus <code>&lt;strong&gt;</code></li>
+                    </ul>
+                </li>
+                <li>
+                    <strong>CSS used in the tables:</strong>
+                    <ul>
+                        <li>All tables: <code>width</code>, <code>border-collapse</code>, <code>padding</code>, <code>border</code>, <code>text-align</code>, and a class selector for each table (<code>.table-classic</code>, <code>.table-dark-theme</code>, <code>.table-rounded</code>, <code>.table-purple</code>, <code>.table-exam</code>)</li>
+                        <li>Table 1: <code>background-color</code> on the header cells</li>
+                        <li>Table 2: <code>background-color</code>, <code>color</code>, <code>font-weight</code>, styled <code>caption</code> and <code>tfoot</code></li>
+                        <li>Table 3: <code>border-radius</code>, <code>border-spacing</code>, <code>overflow</code>, <code>vertical-align</code>, attribute selector <code>td[rowspan]</code></li>
+                        <li>Table 4: <code>background-color</code>, <code>color</code>, <code>font-weight</code>, attribute selector <code>td[colspan]</code></li>
+                        <li>Table 5: <code>vertical-align</code>, attribute selector <code>td[rowspan]</code>, styled <code>caption</code> and <code>tfoot</code></li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+
+        <footer>
+            <p>Assignment 2 &mdash; Web Development</p>
+        </footer>
+
+    </div>
+</body>
+</html>
