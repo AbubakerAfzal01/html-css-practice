@@ -96,7 +96,6 @@ html-css-practice/
 ├── README.md
 │
 ├── HTML/
-│   │
 │   ├── Day-01/
 │   │   ├── index.html
 │   │   ├── notes.txt
@@ -109,43 +108,45 @@ html-css-practice/
 │   │
 │   ├── Day-03/
 │   │   ├── index.html
-│   │   ├── notes.txt
-│   │   ├── README.md
 │   │   ├── about.html
-│   │   └── contact.html
+│   │   ├── contact.html
+│   │   ├── notes.txt
+│   │   └── README.md
 │   │
 │   ├── Day-04/
 │   │   ├── index.html
+│   │   ├── images/
+│   │   │   ├── Screenshot 2026-08-26 045034.png
+│   │   │   └── Screenshot 2026-08-26 050857.png
 │   │   ├── notes.txt
-│   │   ├── README.md
-│   │   └── images/
+│   │   └── README.md
 │   │
 │   ├── Day-05/
 │   │   ├── index.html
 │   │   ├── notes.txt
 │   │   └── README.md
-│   │ 
+│   │
 │   ├── Day-06/
 │   │   ├── index.html
 │   │   ├── notes.txt
 │   │   └── README.md
-│   │ 
+│   │
 │   ├── Day-07/
 │   │   ├── index.html
 │   │   ├── notes.txt
 │   │   └── README.md
-│   │ 
+│   │
 │   └── Day-08/
 │       ├── index.html
-│       ├── project.html
+│       ├── projects.html
 │       ├── about.html
 │       ├── contact.html
+│       ├── image/
+│       │   └── hi.jpg
 │       ├── notes.txt
-│       ├── README.md
-│       └── images/
+│       └── README.md
 │
 ├── CSS/
-│   │
 │   ├── Day-09/
 │   │   ├── index.html
 │   │   ├── style.css
@@ -182,52 +183,88 @@ html-css-practice/
 │   │   ├── notes.txt
 │   │   └── README.md
 │   │
-│   └── Day-15/
+│   ├── Day-15/
 │   │   ├── index.html
 │   │   ├── style.css
 │   │   ├── notes.txt
 │   │   └── README.md
 │   │
-│   └── Day-16/
+│   ├── Day-16/
 │   │   ├── index.html
 │   │   ├── style.css
 │   │   ├── notes.txt
 │   │   └── README.md
 │   │
-│   └── Day-17/
+│   ├── Day-17/
 │   │   ├── index.html
 │   │   ├── style.css
 │   │   ├── notes.txt
 │   │   └── README.md
 │   │
-│   └── Day-18/
+│   ├── Day-18/
 │   │   ├── index.html
 │   │   ├── style.css
 │   │   ├── notes.txt
 │   │   └── README.md
-│   │
-│   └── Day-19/
-|   |   ├── index.html
-|   |   ├── style.css
-|   |   ├── images/
-|   |   │   ├── image-beans.jpg
-|   |   │   ├── image-expert-barista.jpg
-|   |   │   └── image-daily-pastries.jpg
-|   ├── notes.txt      
-|   └── README.md      
-|
+│   │ 
+│   ├── Day-19/
+│   |   ├── index.html
+│   |   ├── style.css
+│   |   ├── images/
+│   |   │   ├── image-beans.jpg
+│   |   │   ├── image-daily-pastries.jpg
+│   |   │   └── image-expert-barista.jpg
+│   |   ├── notes.txt
+│   |   └── README.md
+|   | 
+|   └── Day-20/ Final Project           
+│
+├── Uni-Project/
+│   └── index.html
+│
 └── web-dev-university-course/
-    └── lecture-01/
-        ├── lesson1-2/
-        │   └── Assignments/
-        │       ├── Assignment1.html
-        │       ├── assignment1.css
-        │       ├── hi.jpg
-        │       └── hii.jpg
-        └── practices/
-            ├── practice-01.html
-            ├── practice-02.1.html
-            └── practice-02.html
+    ├── Assignments/
+    │   ├── assignment_01/
+    │   │   ├── Assignment1.html
+    │   │   ├── assignment1.css
+    │   │   ├── hi.jpg
+    │   │   └── hii.jpg
+    │   │
+    │   ├── assignment_02/
+    │   │   ├── index.html
+    │   │   ├── style.css
+    │   │   └── iub.png
+    │   │
+    │   └── assignment_forms_03/
+    │       ├── contact_form/
+    │       │   ├── contact_form.html
+    │       │   └── contact_form.css
+    │       ├── email_form/
+    │       │   ├── email_form.html
+    │       │   └── email_form.css
+    │       ├── feedback_form/
+    │       │   ├── feedback_form.html
+    │       │   └── feedback_form.css
+    │       ├── login_form/
+    │       │   ├── login_form.html
+    │       │   └── login_form.css
+    │       ├── order_form/
+    │       │   ├── order_form.html
+    │       │   └── order_form.css
+    │       ├── search_form/
+    │       │   ├── search_form.html
+    │       │   └── search.css
+    │       ├── signup_form/
+    │       │   ├── Signup_Registration_form.html
+    │       │   └── Signup_Registration_form.css
+    │       └── survey_form/
+    │           ├── survey_form.html
+    │           └── survey_form.css
+    │
+    └── practices/
+        ├── practice-01.html
+        ├── practice-02.html
+        └── practice-02.1.html
 ```
 
 Each completed day contains:
