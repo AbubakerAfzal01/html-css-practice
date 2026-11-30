@@ -350,3 +350,32 @@ https://github.com/AbubakerAfzal01/git-github-practice
   
 ---
 ⭐ **This repository is a work in progress. More practice, projects, and improvements will be added over time.**
+
+<details>
+<summary><b>📗 HTML & CSS Cheat Sheet</b> &nbsp;·&nbsp; <i>click to expand</i></summary>
+
+<br>
+
+A practical quick-reference built from my day-by-day HTML & CSS practice, covering both the HTML and CSS phases of this course.
+
+| Topic | Key Concepts |
+|---|---|
+| 📄 **HTML Basics** | boilerplate · text & lists · links & images · tables |
+| 📝 **Forms & Semantics** | inputs · labels · semantic tags · accessibility |
+| 🎯 **CSS Fundamentals** | selectors · cascade & specificity · colors & typography |
+| 📦 **Layout Basics** | Box Model · units · display & positioning |
+| 🧱 **Modern Layout** | Flexbox · CSS Grid |
+| ✨ **Modern CSS** | variables · `calc()` / `clamp()` · transitions · animations |
+| 📱 **Responsive Design** | mobile-first · media queries · breakpoints |
+
+**Also covered:** pseudo-classes, pseudo-elements and best practices.
+
+<br>
+
+<p align="center">
+  <a href="https://gist.github.com/AbubakerAfzal01/8f6ca9e0bb4b714f4d5b4f4accbce351">
+    <img src="https://img.shields.io/badge/📖_View_Full_Cheat_Sheet-GitHub_Gist-181717?style=for-the-badge&logo=github" alt="View full HTML & CSS cheat sheet on GitHub Gist">
+  </a>
+</p>
+
+</details>
