@@ -53,11 +53,20 @@ The course starts with core HTML concepts and gradually moves into modern CSS, i
 |  17 | Transitions, Transforms & Animations      |  Completed |
 |  18 | Responsive / Mobile-First Design          |  Completed |
 |  19 | CSS Mini Project — Landing Page           |   Completed |
-|  20 | Final Project — Responsive Website        |   Completed  |
+|  20 | Final Project — Responsive Website        |   Completed  | 
+
+
+<p align="left">
+  <a href="https://abubaker-afzal.vercel.app/">   
+    <img src="https://img.shields.io/badge/Day_20 FINAL_PROJECT-Explore_Live_Website-2ea44f?style=for-the-badge" alt="Final Project">
+  </a>
+</p>
+
+
 
 ### Current Progress
 
-**19 / 20 days completed**
+**20 / 20 days completed**
 
 > The CSS roadmap is a flexible plan. Topics and day numbers may change as the course develops.
 
@@ -356,7 +365,7 @@ https://github.com/AbubakerAfzal01/git-github-practice
 
 <br>
 
-A practical quick-reference built from my day-by-day HTML & CSS practice, covering both the HTML and CSS phases of this course.
+A practical quick reference built from my day-by-day HTML & CSS practice, covering both the HTML and CSS phases of this course.
 
 | Topic | Key Concepts |
 |---|---|
